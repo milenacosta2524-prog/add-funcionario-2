@@ -1,0 +1,14 @@
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\bin\Debug\net8.0\addfuncionarios.exe
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\bin\Debug\net8.0\addfuncionarios.deps.json
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\bin\Debug\net8.0\addfuncionarios.runtimeconfig.json
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\bin\Debug\net8.0\addfuncionarios.dll
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\bin\Debug\net8.0\addfuncionarios.pdb
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.AssemblyInfoInputs.cache
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.AssemblyInfo.cs
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.csproj.CoreCompileInputs.cache
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.dll
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\refint\addfuncionarios.dll
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.pdb
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\addfuncionarios.genruntimeconfig.cache
+C:\Users\06798658458\Documents\add funcionarios\addfuncionarios\obj\Debug\net8.0\ref\addfuncionarios.dll
